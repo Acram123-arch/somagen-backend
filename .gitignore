@@ -1,0 +1,9 @@
+.env
+virt
+.idea
+__pycache__
+cbc_tutor/agent/.env
+cbc_tutor/agent/services/cbctutor.json
+cbc_tutor/agent/backend
+/rag.py
+.pytest_cache/

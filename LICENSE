@@ -1,0 +1,35 @@
+PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 KAGIMU ACRAM. All rights reserved.
+
+1. Ownership
+This repository (the Somagen backend), including its source code, prompts, architecture,
+documentation and associated materials (the "Software"), is the property
+of the copyright owner. It is not open source.
+
+2. Permitted Use
+You may view the Software on GitHub only to evaluate the author's work,
+for example for recruitment or technical review. No other license or
+right is granted, whether expressly or by implication.
+
+3. Restrictions
+Without the copyright owner's prior written permission, you may not:
+  a. copy, download, clone or reproduce the Software;
+  b. modify it or create derivative works;
+  c. distribute, publish, sublicense, sell or transfer it;
+  d. run, deploy or host it, or use it commercially or otherwise;
+  e. use any part of it in another product or service;
+  f. use it to train or fine-tune machine learning models.
+
+4. Platform Terms
+Nothing in this license limits rights that GitHub's Terms of Service
+require for public repositories, including viewing and forking within
+GitHub.
+
+5. Permission Requests
+Requests for permission must be sent in writing to acramkagimu@gmail.com.
+
+6. No Warranty
+The Software is provided "as is", without warranty of any kind. To the
+extent permitted by law, the copyright owner is not liable for any claim
+or damages arising from the Software or its use.
