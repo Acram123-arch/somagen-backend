@@ -19,6 +19,7 @@
 ## The Problem
 
 Teachers and students find it difficult to create assessment items under the new curriculum. Somagen generates items and solutions guided by UNEB assessment standards, based on requirements gathered from examiners. The project has been reviewed by teachers.
+
 **Live app:** [somagen.vercel.app](https://somagen.vercel.app)
 
 **Frontend code:** [somagen-frontend](https://github.com/Acram123-arch/somagen-frontend)
@@ -79,7 +80,7 @@ Python, FastAPI, Google ADK, Gemini, Cloud Firestore, asyncio, OpenTelemetry and
 ## Project Structure
 
 ```text
-tutor_new/
+somagen-backend/
 ├── cbc_tutor/
 │   ├── agent/
 │   │   ├── prompts/
